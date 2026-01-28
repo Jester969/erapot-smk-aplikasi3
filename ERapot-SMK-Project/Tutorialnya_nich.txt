@@ -1,0 +1,19 @@
+E-Rapot SMK - Aplikasi Rapot Digital
+
+Cara Install Database
+1. Buka phpMyAdmin
+2. Buat database: db_erapot_smk
+3. Import file database.sql
+
+Cara Setup API
+1. Copy folder erapot_api ke C:\xampp\htdocs\
+2. Jalankan Apache dan MySQL di XAMPP
+
+Cara Install Aplikasi
+1. Install app-debug.apk di HP Android
+2. Atau buka project di Android Studio
+3. Ganti IP di MainActivity.java dengan IP komputer Anda
+
+Login
+- Nama: DELLA NOOR SAFITRI APRILIANI
+- Password: 12345
